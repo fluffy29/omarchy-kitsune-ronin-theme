@@ -29,3 +29,5 @@ omarchy theme install https://github.com/fluffy29/omarchy-kitsune-ronin-theme
 Wallpaper: **Watanabe** from *REDTAIL*, an original work by **TERU** ([pixiv](https://www.pixiv.net/users/925336) · [ArtStation](https://www.artstation.com/teru_by_mashcomix)). Originally posted with the "不夜城" music video by 缶缶 & FAKE TYPE ([pixiv post](https://www.pixiv.net/artworks/112589274)).
 
 All rights to the artwork belong to TERU. If you are the artist and want it changed or removed, please open an issue.
+
+The MIT license in `LICENSE` covers the theme files only; the wallpaper artwork is not covered by the MIT license.

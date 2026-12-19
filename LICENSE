@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This license covers the theme files (colors.toml, README.md, preview.png
-layout). It does NOT cover the wallpaper artwork in backgrounds/, which is
-the work of TERU (https://www.pixiv.net/users/925336); all rights to it
-remain with the artist.
